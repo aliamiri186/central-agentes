@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Central de Agentes IA</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  body { min-height:100vh; background:linear-gradient(135deg,#0f172a 0%,#1e293b 50%,#312e81 100%); color:#fff; padding:40px 20px; }
+  .header { text-align:center; margin-bottom:50px; }
+  .header h1 { font-size:2.6rem; font-weight:800; letter-spacing:-1px; background:linear-gradient(90deg,#60a5fa,#a78bfa,#f472b6); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+  .header p { color:#94a3b8; font-size:1.1rem; margin-top:10px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:28px; max-width:1100px; margin:0 auto; }
+  .card { background:rgba(255,255,255,0.06); backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,0.12); border-radius:22px; padding:32px 28px; text-align:center; transition:transform .25s, box-shadow .25s, border-color .25s; display:flex; flex-direction:column; align-items:center; }
+  .card:hover { transform:translateY(-8px); box-shadow:0 20px 40px rgba(0,0,0,0.4); border-color:rgba(255,255,255,0.3); }
+  .robot { width:90px; height:90px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:44px; margin-bottom:20px; box-shadow:0 8px 24px rgba(0,0,0,0.35); }
+  .c1 .robot { background:linear-gradient(135deg,#22c55e,#15803d); }
+  .c2 .robot { background:linear-gradient(135deg,#3b82f6,#1d4ed8); }
+  .c3 .robot { background:linear-gradient(135deg,#ec4899,#be185d); }
+  .card h2 { font-size:1.4rem; font-weight:700; margin-bottom:8px; }
+  .card .tag { font-size:.78rem; text-transform:uppercase; letter-spacing:1px; color:#cbd5e1; background:rgba(255,255,255,0.1); padding:4px 12px; border-radius:20px; margin-bottom:14px; }
+  .card p { color:#cbd5e1; font-size:.95rem; line-height:1.5; margin-bottom:24px; flex-grow:1; }
+  .btn { display:inline-block; padding:13px 30px; border-radius:30px; font-weight:700; font-size:1rem; text-decoration:none; color:#fff; transition:opacity .2s; width:100%; }
+  .c1 .btn { background:linear-gradient(135deg,#22c55e,#15803d); }
+  .c2 .btn { background:linear-gradient(135deg,#3b82f6,#1d4ed8); }
+  .c3 .btn { background:linear-gradient(135deg,#ec4899,#be185d); }
+  .btn:hover { opacity:.88; }
+  .footer { text-align:center; margin-top:50px; color:#64748b; font-size:.85rem; }
+  .status { display:inline-flex; align-items:center; gap:6px; font-size:.8rem; color:#4ade80; margin-bottom:18px; }
+  .dot { width:8px; height:8px; border-radius:50%; background:#4ade80; box-shadow:0 0 8px #4ade80; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>Central de Agentes IA</h1>
+    <p>Selecione um especialista e inicie uma conversa</p>
+  </div>
+  <div class="grid">
+    <div class="card c1">
+      <div class="robot">🤖</div>
+      <span class="tag">Compras &amp; Estoque</span>
+      <div class="status"><span class="dot"></span> Online</div>
+      <h2>Agente de Compras</h2>
+      <p>Analisa a performance de vendas por fornecedor e sugere pedidos de reposição baseados em entrada x saída.</p>
+      <a class="btn" href="https://amiris.app.n8n.cloud/webhook/09e0b3f5-17bb-434f-b17a-26f74e68c0e6/chat" target="_blank">Conversar &rarr;</a>
+    </div>
+    <div class="card c2">
+      <div class="robot">📊</div>
+      <span class="tag">Google Ads</span>
+      <div class="status"><span class="dot"></span> Online</div>
+      <h2>Especialista Google Ads</h2>
+      <p>Tira dúvidas sobre estratégia de campanhas, palavras-chave, lances e otimização de ROI.</p>
+      <a class="btn" href="https://amiris.app.n8n.cloud/webhook/fede4f7f-a5f0-4126-b26b-4e652030d484/chat" target="_blank">Conversar &rarr;</a>
+    </div>
+    <div class="card c3">
+      <div class="robot">📱</div>
+      <span class="tag">Meta Ads</span>
+      <div class="status"><span class="dot"></span> Online</div>
+      <h2>Especialista Meta Ads</h2>
+      <p>Especialista em Facebook e Instagram Ads: campanhas, públicos, CBO/ABO e métricas.</p>
+      <a class="btn" href="https://amiris.app.n8n.cloud/webhook/7f577e51-aafa-4b04-9b66-b10d1fab55e7/chat" target="_blank">Conversar &rarr;</a>
+    </div>
+  </div>
+  <div class="footer">Powered by n8n • Agentes com IA Claude</div>
+</body>
+</html>
